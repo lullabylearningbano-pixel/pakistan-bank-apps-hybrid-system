@@ -1,0 +1,15 @@
+{
+  "test_type": "local_simulation_not_bank_server",
+  "requests": 10000,
+  "single_server": {
+    "avg_sec": 3.2,
+    "p95_sec": 4.89,
+    "success_percent": 96.5
+  },
+  "hybrid_4_servers_cache": {
+    "avg_sec": 0.76,
+    "p95_sec": 1.29,
+    "success_percent": 100.0
+  },
+  "speed_improvement_percent": 76
+}
