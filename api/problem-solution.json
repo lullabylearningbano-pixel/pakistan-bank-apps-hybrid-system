@@ -1,0 +1,23 @@
+{
+  "overall_now": 80,
+  "overall_target": 100,
+  "method": "legal_recovery_not_hacking",
+  "banks": {
+    "easypaisa": {
+      "now": 65,
+      "target": 100
+    },
+    "abl": {
+      "now": 65,
+      "target": 100
+    },
+    "jazzcash": {
+      "now": 85,
+      "target": 100
+    },
+    "all_banks": {
+      "now": 80,
+      "target": 100
+    }
+  }
+}
