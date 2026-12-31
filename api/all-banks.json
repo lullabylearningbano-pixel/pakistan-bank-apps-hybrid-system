@@ -1,0 +1,28 @@
+{
+  "status": "plan_ready",
+  "coverage": "all_pakistan_banks",
+  "banks": [
+    "Meezan Bank",
+    "ABL Allied Bank",
+    "HBL",
+    "UBL",
+    "MCB",
+    "NBP",
+    "Bank Alfalah",
+    "Askari Bank",
+    "Faysal Bank",
+    "Dubai Islamic Bank",
+    "BankIslami",
+    "JS Bank",
+    "Soneri Bank",
+    "Samba Bank",
+    "Standard Chartered Pakistan",
+    "Bank of Punjab",
+    "Sindh Bank",
+    "Easypaisa",
+    "JazzCash",
+    "UPaisa",
+    "Raast"
+  ],
+  "actual_bank_connection": false
+}

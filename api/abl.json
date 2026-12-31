@@ -1,0 +1,13 @@
+{
+  "bank": "ABL Allied Bank",
+  "service": "hybrid_plan_included",
+  "status": "plan_ready",
+  "actual_bank_connection": false,
+  "features": [
+    "extra_app_capacity",
+    "mfa_device_binding",
+    "fraud_monitoring",
+    "uae_encrypted_backup",
+    "disaster_recovery"
+  ]
+}
