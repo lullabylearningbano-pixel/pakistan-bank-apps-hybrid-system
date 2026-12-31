@@ -1,0 +1,11 @@
+{
+  "github_role": "code_report_status_only",
+  "power_source": "verified_extra_servers",
+  "bank_connection": false,
+  "permission_required": [
+    "bank_official_permission",
+    "state_bank_approval",
+    "secure_api_credentials"
+  ],
+  "customer_data_on_github": false
+}
