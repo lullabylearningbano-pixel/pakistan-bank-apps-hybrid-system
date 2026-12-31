@@ -1,0 +1,14 @@
+{
+  "status": "boost_plan_live",
+  "scope": "all_pakistan_banks_and_wallets",
+  "actions": [
+    "auto_scale",
+    "load_balancer",
+    "cache",
+    "database_tuning",
+    "payment_queue",
+    "auto_reversal",
+    "24_7_monitoring",
+    "uae_backup"
+  ]
+}
