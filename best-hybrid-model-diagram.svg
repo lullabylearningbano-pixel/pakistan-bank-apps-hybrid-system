@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" rx="32" fill="#071224"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="42" font-weight="bold" fill="white">Best Hybrid Model</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="150" width="210" height="150" rx="24" fill="#12365d" stroke="#7aa7ff" stroke-width="3"/><text x="145" y="210" font-size="28" fill="white">Customer App</text><text x="145" y="250" font-size="19" fill="#a8dcff">Login • Transfer</text>
+<text x="278" y="235" font-size="42" fill="#7dffb2">→</text>
+<rect x="315" y="150" width="210" height="150" rx="24" fill="#12365d" stroke="#35d68a" stroke-width="3"/><text x="420" y="210" font-size="28" fill="white">Security Gate</text><text x="420" y="250" font-size="19" fill="#a8dcff">WAF • Bot Protection</text>
+<text x="553" y="235" font-size="42" fill="#7dffb2">→</text>
+<rect x="590" y="150" width="240" height="150" rx="24" fill="#12365d" stroke="#ffc44d" stroke-width="3"/><text x="710" y="210" font-size="28" fill="white">UAE Hosting</text><text x="710" y="250" font-size="19" fill="#a8dcff">Extra Servers • Backup</text>
+<text x="858" y="235" font-size="42" fill="#7dffb2">→</text>
+<rect x="895" y="150" width="260" height="150" rx="24" fill="#12365d" stroke="#35d68a" stroke-width="3"/><text x="1025" y="210" font-size="28" fill="white">Pakistan Bank</text><text x="1025" y="250" font-size="19" fill="#a8dcff">Core • Ledger • Keys</text>
+<rect x="240" y="360" width="720" height="82" rx="22" fill="#f5faff"/><text x="600" y="395" font-size="24" font-weight="bold" fill="#12365d">USA / China Security Tools</text><text x="600" y="425" font-size="19" fill="#12365d">Monitoring • CDN • Non-sensitive Processing</text>
+</g></svg>

@@ -1,0 +1,11 @@
+{
+  "status": "partly restored",
+  "working": [
+    "Easypaisa-to-Easypaisa",
+    "mobile load",
+    "bundles",
+    "card",
+    "ATM"
+  ],
+  "pending": "remaining services restoring"
+}

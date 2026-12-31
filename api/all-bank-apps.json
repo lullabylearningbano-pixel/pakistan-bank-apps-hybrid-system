@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-30",
+  "easypaisa": {
+    "status": "partly restored",
+    "working": [
+      "Easypaisa-to-Easypaisa",
+      "mobile load",
+      "bundles",
+      "card",
+      "ATM"
+    ],
+    "pending": "remaining services restoring"
+  },
+  "jazzcash": {
+    "status": "reported restored",
+    "delays_possible": true,
+    "cyberattack_confirmed": false
+  },
+  "upaisa": {
+    "status": "reported working",
+    "full_restoration_detail": "limited"
+  },
+  "raast": {
+    "status": "secure and operational",
+    "note": "individual bank feature may be restricted"
+  },
+  "major_bank_apps": {
+    "status": "mostly restored",
+    "note": "some features may be temporarily restricted for security"
+  },
+  "system_servers": {
+    "pakistan_core": "protected",
+    "verified_extra_hosting": "standby",
+    "uae_backup": "standby",
+    "usa_china_security_tools": "planned"
+  },
+  "customer_funds": "reported safe",
+  "successful_cyberattack_confirmed": false
+}
